@@ -19,43 +19,51 @@
 
     </div>
     <template id="rsvp-template">
-        <label class="rsvp-label">
-            <span class="label-text">RSVP</span>
-            <select name="rsvp-select" class="rsvp-select">
-                <option disabled selected value="">Select</option>
-                <option value="Attending">I'll be there!</option>
-                <option value="Declined">I can't make it</option>
-            </select>
-        </label>
+        <div>
+            <label class="rsvp-label">
+                <span class="label-text">RSVP</span>
+                <select name="rsvp-select" class="rsvp-select">
+                    <option disabled selected value="">Select</option>
+                    <option value="Attending">I'll be there!</option>
+                    <option value="Declined">I can't make it</option>
+                </select>
+            </label>
+        </div>
     </template>
     <template id="primary-name-template">
-        <h3></h3>
+        <div>
+            <h3></h3>
+        </div>
     </template>
     <template id="plus-one-name-template">
-        <h5>Plus one's name</h5>
-        <label class="plus-one-first-name-label">
-            <span class="label-text">First Name</span>
-            <input class="plus-one-first-name" type="text" name="plus-one-first-name">
-        </label>
-        <label class="plus-one-last-name-label">
-            <span class="label-text">Last Name</span>
-            <input class="plus-one-last-name" type="text" name="plus-one-first-name">
-        </label>
+        <div>
+            <h5>Plus one's name</h5>
+            <label class="plus-one-first-name-label">
+                <span class="label-text">First Name</span>
+                <input class="plus-one-first-name" type="text" name="plus-one-first-name">
+            </label>
+            <label class="plus-one-last-name-label">
+                <span class="label-text">Last Name</span>
+                <input class="plus-one-last-name" type="text" name="plus-one-first-name">
+            </label>
+        </div>
     </template>
     <template id="meal-template">
-        <label class="meal-choice-label">
-            <span class="label-text">Meal Choice</span>
-            <select name="meal-choice" class="meal-choice">
-                <option disabled selected value="">Select a meal choice</option>
-                <option value="Chicken">Chicken</option>
-                <option value="Fish">Fish</option>
-                <option value="No Preference">No Preference</option>
-            </select>
-        </label>
-        <label class="dietary-notes-label">
-            <span class="label-text">Dietary Notes</span>
-            <input type="text" name="dietary-notes" class="dietary-notes">
-        </label>
+        <div>
+            <label class="meal-choice-label">
+                <span class="label-text">Meal Choice</span>
+                <select name="meal-choice" class="meal-choice">
+                    <option disabled selected value="">Select a meal choice</option>
+                    <option value="Chicken">Chicken</option>
+                    <option value="Fish">Fish</option>
+                    <option value="No Preference">No Preference</option>
+                </select>
+            </label>
+            <label class="dietary-notes-label">
+                <span class="label-text">Dietary Notes</span>
+                <input type="text" name="dietary-notes" class="dietary-notes">
+            </label>
+        </div>
     </template>
 </body>
 

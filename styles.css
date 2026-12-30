@@ -1,3 +1,21 @@
 body {
-    color-scheme: light dark
+    color-scheme: light dark;
+    padding-block: 50px;
+}
+
+label:not(.checkbox-label) {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select {
+    display: block;
+    width: 200px;
+}
+
+.checkbox-label {
+    display: flex;
+    flex-direction: row;
+    text-align: left;
+    justify-content: flex-start;
 }

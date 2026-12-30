@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="styles.css">
     <script type="module" src="script.js"></script>
 </head>
+
 <body>
     <form id="lookup-form">
         <input id="invite-code-input" type="text" placeholder="JUNIPER21">
@@ -14,7 +16,47 @@
     </form>
     <p id="lookup-message">Find your invitation.</p>
     <div id="rsvp-response-container">
-        
+
     </div>
+    <template id="rsvp-template">
+        <label class="rsvp-label">
+            <span class="label-text">RSVP</span>
+            <select name="rsvp-select" class="rsvp-select">
+                <option disabled selected value="">Select</option>
+                <option value="Attending">I'll be there!</option>
+                <option value="Declined">I can't make it</option>
+            </select>
+        </label>
+    </template>
+    <template id="primary-name-template">
+        <h3></h3>
+    </template>
+    <template id="plus-one-name-template">
+        <h5>Plus one's name</h5>
+        <label class="plus-one-first-name-label">
+            <span class="label-text">First Name</span>
+            <input class="plus-one-first-name" type="text" name="plus-one-first-name">
+        </label>
+        <label class="plus-one-last-name-label">
+            <span class="label-text">Last Name</span>
+            <input class="plus-one-last-name" type="text" name="plus-one-first-name">
+        </label>
+    </template>
+    <template id="meal-template">
+        <label class="meal-choice-label">
+            <span class="label-text">Meal Choice</span>
+            <select name="meal-choice" class="meal-choice">
+                <option disabled selected value="">Select a meal choice</option>
+                <option value="Chicken">Chicken</option>
+                <option value="Fish">Fish</option>
+                <option value="No Preference">No Preference</option>
+            </select>
+        </label>
+        <label class="dietary-notes-label">
+            <span class="label-text">Dietary Notes</span>
+            <input type="text" name="dietary-notes" class="dietary-notes">
+        </label>
+    </template>
 </body>
+
 </html>
